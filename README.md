@@ -8,7 +8,7 @@ Senior Software Engineer building hands-on AWS + GenAI projects and AI-assisted 
 
 **[Grounded RAG](https://github.com/Gulsher-19I-0445/Rag-implementation)** — A RAG app over local PDFs/DOCX that refuses to answer what it can't ground, with hash-based document lifecycle sync and three live evaluation metrics per response. Built framework-free on Chroma + fastembed with a swappable Groq/Ollama backend.
 
-**[Ripple](https://github.com/Gulsher-19I-0445/ripple-qa)** — Release impact analyzer for QA engineers. Reads a Jira ticket, cross-references Confluence docs and your test suite, and reports what's at risk, which tests to run, and where coverage gaps are. Published on npm; supports Claude, GitHub Models, OpenAI, and local Ollama.
+**[Ripple](https://github.com/Gulsher-19I-0445/ripple-qa)** — An AI agent pipeline that reads a Jira ticket, cross-references Confluence docs and an existing test suite, and generates a structured report: risk level, impacted areas, recommended tests, and coverage gaps. Published on npm; supports Claude, GitHub Models, OpenAI, and local Ollama.
 
 **AWS GenAI Chatbot Platform** — A multi-phase AWS learning series: EC2-based chatbot infra → full serverless rebuild → the RAG and agentic-TTS projects above, extending the same platform end to end.
 
