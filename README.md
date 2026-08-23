@@ -1,6 +1,6 @@
 # Hi, I'm Gulsher 👋
 
-Senior Software Engineer (QA/SDET) building AI-assisted engineering tooling and shipping hands-on AWS + GenAI projects.
+Senior Software Engineer building hands-on AWS + GenAI projects and AI-assisted engineering tooling. 
 
 ## 🚀 Featured Projects
 
