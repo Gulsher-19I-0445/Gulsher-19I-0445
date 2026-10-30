@@ -33,8 +33,8 @@ I build AI agents into my engineering workflow — Claude MCP + GitHub Copilot, 
 - AWS Certified Cloud Practitioner (CLF-C02)
 
 ## 📈 Currently
-
-Working through a multi-phase AWS + GenAI project series (serverless architecture, RAG, agentic workflows) and going deeper on applied AI/LLM systems, toward AWS Certified Solutions Architect.
+- A test automation framework in Golang that is targeting 90%+ test coverage for Extreme Fabric over SDWAN with focus on Deep Packet Inspection and Application Recognition.
+- Working through a multi-phase AWS + GenAI project series (serverless architecture, RAG, agentic workflows) and going deeper on applied AI/LLM systems, toward AWS Certified Solutions Architect.
 
 ## 📫 Reach me
 
