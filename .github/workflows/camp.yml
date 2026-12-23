@@ -1,0 +1,36 @@
+# Redraws camp/camp.svg every night from recent contributions.
+name: Camp
+
+on:
+  schedule:
+    - cron: "25 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/camp.yml, scripts/camp.py]
+
+permissions:
+  contents: write
+
+concurrency: camp
+
+jobs:
+  camp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Draw the camp
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          python3 scripts/camp.py "$LOGIN" camp
+          python3 scripts/camp.py --gallery camp
+      - name: Commit if it changed
+        run: |
+          git add camp
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet --message "camp: draw today's camp"
+          git push --quiet

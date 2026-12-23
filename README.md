@@ -2,6 +2,34 @@
 
 Senior Software Engineer building hands-on AWS + GenAI projects and AI-assisted engineering tooling. 
 
+## 🤠 The Dry Creek Outfit
+
+My outlaw camp. When I commit, the gang thrives. When I go quiet, they start to leave.
+
+<p align="center">
+  <img src="camp/camp.svg" width="100%" alt="Pixel-art outlaw camp that thrives or falls apart depending on my recent commits">
+</p>
+
+<details>
+<summary>See all six stages and meet the gang</summary>
+
+| Stage | When |
+|---|---|
+| 1: Snowbound Pass | Just getting going again |
+| 2: Golden Meadow | 3+ active days in the last 14, and a commit in the last 3 days |
+| 3: Red Canyon | 4 to 7 quiet days |
+| 4: Ghost Town Rain | 8 to 14 quiet days |
+| 5: Dust Storm Flats | 15 to 29 quiet days |
+| 6: The Burnt Woods | 30+ quiet days |
+
+<img src="camp/stage-1.svg" width="49%" alt="Stage 1: Snowbound Pass"> <img src="camp/stage-2.svg" width="49%" alt="Stage 2: Golden Meadow">
+<img src="camp/stage-3.svg" width="49%" alt="Stage 3: Red Canyon"> <img src="camp/stage-4.svg" width="49%" alt="Stage 4: Ghost Town Rain">
+<img src="camp/stage-5.svg" width="49%" alt="Stage 5: Dust Storm Flats"> <img src="camp/stage-6.svg" width="49%" alt="Stage 6: The Burnt Woods">
+
+**The gang:** Silas (the boss, green duster) · Mae (knives) · Otis (stew) · Wren (guitar) · Doc Pell (books) · Cass and Boone (cards) · Tully (firewood) · Ines (horses) · Old Harlan (naps) · Juno and Biscuit the dog · and me, coding by the fire
+
+</details>
+
 ## 🚀 Featured Projects
 
 **[Agentic TTS on AWS](https://github.com/Gulsher-19I-0445/Agentic-tts-aws)** — A Pydantic AI agent on Amazon Bedrock that turns a transcript + voice description into synthesized speech via Polly, running asynchronously through Lambda/SQS/SNS with presigned download links. Ships with a test suite proving the raw transcript never reaches the model.
