@@ -2,7 +2,7 @@
 
 Senior Software Engineer building hands-on AWS + GenAI projects and AI-assisted engineering tooling. 
 
-## 🤠 The Dry Creek Outfit
+## 🤠 The Dry Creek Outfit (Inspired by Red Dead Redemption 2)
 
 My outlaw camp. When I commit, the gang thrives. When I go quiet, they start to leave.
 
